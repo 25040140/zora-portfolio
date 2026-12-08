@@ -1,0 +1,1 @@
+window.educationPhotos = {"beihai": [{"src": "assets/education/beihai-5a1eccf0d2c0ca9d.webp", "alt": "\u5317\u6d77\u827a\u672f\u8bbe\u8ba1\u5b66\u9662\u7684\u7167\u7247"}], "ual": [{"src": "assets/education/ual-71b7fe0dca1208ae.webp", "alt": "\u4f26\u6566\u827a\u672f\u5927\u5b66\uff08UAL\uff09\u7684\u7167\u7247"}]};
