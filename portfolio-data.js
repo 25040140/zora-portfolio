@@ -54,7 +54,7 @@ const sections = [
         dates: '2023',
         title: '中国邮政池州分公司标准化视觉形象',
         role: '商业项目 · 池州南门广告公司',
-        summary: '参与池州邮政示范自提点和揽投部的视觉形象更新，工作包括物料设计制作、文件调整及交付。物料经审核后在相关站点安装使用。'
+        summary: '参与池州邮政示范自提点和揽投部的视觉形象更新，负责相关物料的设计制作与文件调整。项目已交付，物料经审核后在相关站点安装使用。'
       },
       {
         dates: '2022',
@@ -93,6 +93,32 @@ const bookInteriorGalleries = [
     src: `assets/projects/ming-an/interiors/${filePrefix}_${String(index + 1).padStart(2, '0')}_Interior.webp`,
     alt: `${book}内页展示：${caption}`,
     caption
+  }))
+}));
+
+const cycleOfDesireGalleries = [
+  ['装置与织物', [
+    ['installation-alternate', '黄色织物铺在金色和黑白盒体之间的另一种陈列', '装置陈列方案'],
+    ['fabric-samples', '并排摆放的彩色、黑白织物与深色样片', '织物样本']
+  ]],
+  ['拼贴海报', [
+    ['collage-poster-01', '手部、人物和物件叠置在绿红色为主的画面中', '拼贴海报 01'],
+    ['collage-poster-02', '以橙色和黄色为主的手部与物件拼贴', '拼贴海报 02'],
+    ['collage-poster-03', '红色背景上由彩色方格组成的球体，底部有手的图像', '拼贴海报 03'],
+    ['collage-poster-04', '黄色背景上的人物、手部与几何碎片拼贴', '拼贴海报 04']
+  ]],
+  ['图案生成', [
+    ['touchdesigner-nodes', 'TouchDesigner 中连接多张图像的节点网络', 'TouchDesigner 节点'],
+    ['touchdesigner-pattern', '软件界面中由密集的彩色块构成的图案', '生成图案样本']
+  ]],
+  ['盒体试样', [
+    ['box-checkerboard', '黑白棋盘格与白色表面组合的立方体', '黑白棋盘格盒体'],
+    ['box-checkerboard-colour', '黑白棋盘格与彩色拼贴图案组合的立方体', '棋盘格与彩色图案盒体']
+  ]]
+].map(([title, entries]) => ({
+  title,
+  images: entries.map(([file, alt, caption]) => ({
+    src: `assets/projects/cycle-of-desire/${file}.webp`, alt, caption
   }))
 }));
 
@@ -157,12 +183,14 @@ const caseDetails = {
       ['02_colour_cube', '彩色图案盒体近照', '彩色盒体'],
       ['03_woven_pattern_cube', '带交织图案的盒体近照', '交织图案盒体'],
       ['04_weaving_process', '交织图案的织物制作示意', '织物制作过程']
-    ]
+    ],
+    galleries: cycleOfDesireGalleries
   },
   postal: {
     title: '中国邮政池州分公司标准化视觉形象',
+    role: '商业项目 · 池州南门广告公司 · 已交付',
     paragraphs: [
-      '为中国邮政池州分公司的示范自提点和揽投部更新线下视觉。我参与门头、收银区标识、公告栏和室内展板的设计制作与交付，相关物料经审核后在站点安装使用。'
+      '中国邮政池州分公司的站点视觉更新项目已实际交付，相关物料经审核后已在示范自提点和揽投部安装投入使用。我参与了门头、收银区标识、公告栏和室内展板的设计制作与交付。'
     ],
     images: [
       ['chizhou-storefront', '池州服务站安装后的绿色门头，可见中国邮政标识和服务站名称', '池州综合便民服务站 · 铝板门头与 PVC 字']
