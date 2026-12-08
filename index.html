@@ -4,100 +4,199 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#080808">
-  <title>作品总览 · Zora 郑雨</title>
-  <link rel="icon" href="../assets/tomato.png" type="image/png">
-  <link rel="stylesheet" href="../style.css">
-  <script src="../assets/education/photos.js" defer></script>
-  <script src="../assets/projects/mood-delayed/process.js" defer></script>
-  <script src="../portfolio-data.js" defer></script>
-  <script src="../assets/wechat-qr.js" defer></script>
-  <script src="../site.js" defer></script>
-  <script src="../subpages.js" defer></script>
+  <title>Zora 郑雨 · 设计作品集</title>
+  <link rel="icon" href="assets/tomato.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="assets/education/photos.js" defer></script>
+  <script src="assets/projects/mood-delayed/process.js" defer></script>
+  <script src="portfolio-data.js" defer></script>
+  <script src="assets/wechat-qr.js" defer></script>
+  <script src="site.js" defer></script>
+  <script src="signature.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">跳转到正文</a>
   <div class="page" id="top">
     <header class="masthead">
-      <a class="signature" href="../" aria-label="郑雨，回到首页"><span lang="en">Zora.</span></a>
+      <a class="signature" href="#top" aria-label="郑雨，回到首页">
+        <span lang="en">Zora.</span>
+      </a>
       <nav class="main-nav" aria-label="网站导航">
-        <a href="../resume/">履历</a>
-        <a href="./" aria-current="page">作品</a>
+        <a href="resume/">履历</a>
+        <a href="works/">作品</a>
       </nav>
       <button type="button" class="nav-contact" data-contact-trigger aria-haspopup="dialog">联系 <span aria-hidden="true">↗</span></button>
     </header>
 
     <main id="main">
-      <header class="page-intro">
-        <h1 lang="en">Works</h1>
-        <p>网页原型、书籍、装置与商业视觉。</p>
-      </header>
-        <div class="work-grid works-index-grid">
+      <section class="opening" aria-labelledby="opening-title">
+        <div class="opening-content">
+          <h1 id="opening-title" class="opening-name">
+            <span class="visually-hidden" lang="en">Zora</span>
+            <svg class="opening-signature" viewBox="0 0 675 275" aria-hidden="true" focusable="false">
+              <path class="signature-stroke" pathLength="1000" d="M 15 91 C 76 89 120 80 171 73 C 200 68 225 63 248 59 C 260 57 262 60 253 71 C 216 115 164 170 116 218 C 97 238 110 247 141 240 C 185 231 228 213 268 190 C 277 173 297 151 317 152 C 338 153 339 176 326 195 C 313 214 290 222 278 212 C 264 200 271 172 294 160 C 307 153 318 154 322 159 C 333 172 351 169 367 154 C 361 173 353 202 348 213 C 360 190 373 157 386 150 C 396 145 403 152 401 162 C 399 173 416 174 432 162 C 448 148 468 148 477 157 C 488 166 474 193 459 205 C 443 218 426 219 421 206 C 416 189 433 170 450 161 C 460 156 472 154 480 158 C 474 174 462 197 475 206 C 489 216 513 185 535 183 C 569 178 607 183 651 172"/>
+              <g class="signature-hand" opacity="0">
+                <path d="M 214 19 C 192 13 171 7 159 -6 C 148 -18 146 -35 134 -45 C 126 -52 116 -55 104 -58 C 88 -63 68 -70 55 -68 C 44 -67 37 -59 30 -50 L 17 -31 C 12 -23 12 -17 16 -14 C 21 -12 26 -14 31 -20 L 48 -37 C 53 -40 57 -41 62 -38 L 72 -29 C 56 -18 39 -12 30 -1 C 25 6 23 16 27 17 C 32 19 37 11 40 4 C 37 15 43 23 50 24 C 55 25 58 22 58 17 C 60 24 68 31 75 30 C 80 29 83 25 82 19 C 94 32 110 40 130 44 C 149 48 166 46 184 51 L 214 57"/>
+                <path d="M 0 0 L 15 -9 L 156 -67 Q 162 -70 165 -65 L 168 -60 Q 170 -55 165 -52 L 18 1 Z"/>
+                <path class="signature-hand-detail" d="M 15 -9 L 18 1 M 126 -54 L 155 -66 Q 159 -67 161 -63"/>
+                <path d="M 119 10 C 108 0 97 -4 86 -7 C 75 -10 67 -13 57 -16 C 48 -19 39 -19 32 -15 C 25 -11 26 -5 32 -1 C 38 3 49 2 57 4 C 69 7 76 13 86 21 C 99 31 112 35 125 33"/>
+                <path class="signature-hand-detail" d="M 33 -13 C 41 -16 47 -14 51 -10 C 52 -6 47 -3 41 -3 C 37 -3 33 -5 32 -8 M 43 5 C 46 11 50 15 56 16 M 63 10 C 66 17 71 21 77 21 M 64 -41 C 67 -44 70 -46 74 -46 M 146 25 C 153 32 162 35 172 35"/>
+              </g>
+            </svg>
+          </h1>
+          <p class="opening-role">我是郑雨，一名关注数字体验与技术公平的视觉设计师。</p>
+          <p class="opening-summary">
+            <span>伦敦艺术大学 · <span lang="en">Internet Equalities</span> 硕士</span>
+            <span>北海艺术设计学院 · 视觉传达设计本科</span>
+          </p>
+          <a class="contact-trigger opening-work-link" href="#work">查看精选作品 <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="opening-controls">
+          <button class="opening-replay" type="button" hidden>重播手写 <span aria-hidden="true">↻</span></button>
+          <a class="opening-scroll" href="#profile">向下浏览 <span aria-hidden="true">↓</span></a>
+        </div>
+      </section>
+
+      <section class="hero" id="profile" aria-labelledby="hero-title">
+        <figure class="hero-image hero-image-portrait">
+          <div class="hero-photo"><img src="assets/zora-london.webp" alt="郑雨站在伦敦威斯敏斯特桥上，身后是大本钟" width="1548" height="2100" fetchpriority="high"></div>
+        </figure>
+        <div class="hero-copy">
+          <div>
+            <h2 id="hero-title" lang="en">Hi, I’m Zora.</h2>
+            <p class="hero-role">从视觉传达到数字产品研究</p>
+            <p class="hero-intro">我是郑雨。曾从事商业视觉设计，现在关注数字平台上的信息如何被理解和使用。</p>
+          </div>
+          <div class="hero-actions">
+            <button type="button" id="open-contact" class="contact-trigger" data-contact-trigger aria-haspopup="dialog" lang="en">Text me <span aria-hidden="true">↗</span></button>
+            <div class="hero-availability">
+              <span>到岗时间</span>
+              <strong>随时到岗</strong>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="editorial-section about" id="about" aria-labelledby="about-title">
+        <div class="section-heading">
+          <h2 id="about-title">关于我</h2>
+        </div>
+        <p class="section-lead about-lead">我从品牌和印刷设计出发，逐渐把对使用场景的关注带进数字产品研究。</p>
+        <div class="about-copy">
+          <p>做平面设计师时，我负责过海报、标识和信息展板，也跟过印刷和安装。这段经历让我习惯从实际使用场景出发，把设计做进交付的每一个环节。</p>
+          <p>在伦敦艺术大学的毕业项目 <span lang="en">Rider Voice</span> 中，我以外卖骑手为对象，探索如何记录工时与报酬、整理配送事件并导出记录。</p>
+        </div>
+      </section>
+
+      <section class="editorial-section work" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <h2 id="work-title">精选项目</h2>
+        </div>
+        <p class="section-lead work-lead">从网页原型、书籍与装置，到实际落地的站点视觉。</p>
+        <div class="work-grid">
           <a class="case-card" id="work-rider" href="https://git.arts.ac.uk/pages/y-zheng0520252/rider-voice-final/" target="_blank" rel="noopener noreferrer">
             <picture class="rider-preview">
-              <source media="(max-width: 580px)" srcset="../assets/rider-voice-mobile.webp" width="900" height="893">
-              <img src="../assets/rider-voice.webp" width="1500" height="812" alt="Rider Voice 的 My time 界面，显示工作记录表单" fetchpriority="high">
+              <source media="(max-width: 580px)" srcset="assets/rider-voice-mobile.webp" width="900" height="893">
+              <img src="assets/rider-voice.webp" width="1500" height="812" alt="Rider Voice 的 My time 界面，显示工作记录表单" loading="lazy" decoding="async">
             </picture>
             <span class="case-caption">
               <span><strong lang="en">Rider Voice</strong><small>面向外卖骑手的交互原型，演示如何记录工时与报酬、整理配送事件并导出记录。</small></span>
               <span class="case-date">2026 <span aria-hidden="true">↗</span></span>
             </span>
           </a>
-          <a class="case-card" data-case="mood-delayed" href="mood-delayed/">
+          <button class="case-card" type="button" data-case="mood-delayed" aria-haspopup="dialog">
             <span class="project-cover">
-              <img src="../assets/projects/mood-delayed/00_main.webp" width="1800" height="1356" alt="" decoding="async">
+              <img src="assets/projects/mood-delayed/00_main.webp" width="1800" height="1356" alt="" loading="lazy" decoding="async">
             </span>
             <span class="case-caption">
               <span><strong>情绪滞后</strong><small>视觉识别与互动装置</small></span>
               <span class="case-date" aria-hidden="true"><span>↗</span></span>
             </span>
-          </a>
-          <a class="case-card" data-case="ming-an" href="ming-an/">
+          </button>
+          <button class="case-card" type="button" data-case="ming-an" aria-haspopup="dialog">
             <span class="project-cover">
-              <img src="../assets/projects/ming-an/00_main.webp" width="1800" height="1200" alt="" loading="lazy" decoding="async">
+              <img src="assets/projects/ming-an/00_main.webp" width="1800" height="1200" alt="" loading="lazy" decoding="async">
             </span>
             <span class="case-caption">
               <span><strong>明 / 暗</strong><small>书籍设计</small></span>
               <span class="case-date" aria-hidden="true"><span>↗</span></span>
             </span>
-          </a>
-          <a class="case-card" data-case="cycle-of-desire" href="cycle-of-desire/">
+          </button>
+          <button class="case-card" type="button" data-case="cycle-of-desire" aria-haspopup="dialog">
             <span class="project-cover">
-              <img src="../assets/projects/cycle-of-desire/00_main.webp" width="1800" height="845" alt="" loading="lazy" decoding="async">
+              <img src="assets/projects/cycle-of-desire/00_main.webp" width="1800" height="845" alt="" loading="lazy" decoding="async">
             </span>
             <span class="case-caption">
               <span><strong>欲望循环</strong><small>视觉实验与装置</small></span>
               <span class="case-date" aria-hidden="true"><span>↗</span></span>
             </span>
-          </a>
-          <a class="case-card" data-case="postal" href="postal/">
+          </button>
+          <button class="case-card" type="button" data-case="postal" aria-haspopup="dialog">
             <span class="project-cover postal-cover">
-              <img src="../assets/projects/postal/chizhou-storefront.webp" width="800" height="800" alt="" loading="lazy" decoding="async">
+              <img src="assets/projects/postal/chizhou-storefront.webp" width="800" height="800" alt="" loading="lazy" decoding="async">
             </span>
             <span class="case-caption">
               <span><strong>中国邮政 · 池州</strong><small>标准化视觉形象 · 已交付</small></span>
               <span class="case-date">2023 <span aria-hidden="true">↗</span></span>
             </span>
-          </a>
-          <a class="case-card" data-case="scorned" href="scorned/">
-            <span class="project-cover">
-              <img src="../assets/projects/scorned/00_main.webp" width="1800" height="1251" alt="" loading="lazy" decoding="async">
-            </span>
-            <span class="case-caption">
-              <span><strong lang="en">SCORNED</strong><small>像素游戏界面设计</small></span>
-              <span class="case-date" aria-hidden="true"><span>↗</span></span>
-            </span>
-          </a>
+          </button>
         </div>
-      <nav class="page-switch" aria-label="继续浏览">
-        <a href="../">← 首页</a><a href="../resume/">个人履历 →</a>
-      </nav>
+        <a class="work-more" href="works/">查看更多作品 <span aria-hidden="true">↗</span></a>
+      </section>
+
+      <section class="editorial-section experience-highlights" id="experience" aria-labelledby="experience-title">
+        <div class="section-heading">
+          <h2 id="experience-title">个人经历</h2>
+        </div>
+        <p class="section-lead">从商业视觉的现场交付，到数字产品的研究与原型。</p>
+        <div class="experience-cards">
+          <button class="experience-card" type="button" data-section-select="1" aria-label="工作经历" aria-haspopup="dialog">
+            <span class="experience-card-title">平面设计师 <span aria-hidden="true">↗</span></span>
+            <span class="experience-card-meta">池州南门广告公司</span>
+            <span class="experience-card-copy">参与中国邮政池州分公司的站点视觉更新，跟进标识、展板和印刷物料从版式调整到现场安装。</span>
+          </button>
+          <button class="experience-card" type="button" data-section-select="0" aria-label="教育背景" aria-haspopup="dialog">
+            <span class="experience-card-title">数字产品研究 <span aria-hidden="true">↗</span></span>
+            <span class="experience-card-meta">伦敦艺术大学（UAL）</span>
+            <span class="experience-card-copy">完成 Internet Equalities 硕士学习，以外卖骑手的工作记录和事件整理为题，设计交互原型 Rider Voice。</span>
+          </button>
+        </div>
+        <a class="section-page-link experience-more" href="resume/">查看完整履历 ↗</a>
+      </section>
+
+      <section class="editorial-section faq" id="faq" aria-labelledby="faq-title">
+        <div class="section-heading">
+          <h2 id="faq-title" lang="en">FAQ</h2>
+        </div>
+        <div class="faq-copy">
+          <p class="section-lead">关于我的设计工具、研究与合作方式。</p>
+          <dl class="faq-chat">
+            <div class="faq-exchange">
+              <dt>你平时用哪些设计工具？</dt>
+              <dd>我用 Figma 做界面和交互原型，用 Photoshop、Illustrator 和 InDesign 处理图像、图形与版式。网页原型还会用到 HTML、CSS 和基础 JavaScript。</dd>
+            </div>
+            <div class="faq-exchange">
+              <dt>你会做用户研究或测试吗？</dt>
+              <dd>我会用桌面研究、公开资料和竞品调研梳理问题。Rider Voice 就是基于公开资料设计的低保真原型，用虚构记录演示操作流程。</dd>
+            </div>
+            <div class="faq-exchange">
+              <dt>你怎么处理项目反馈？</dt>
+              <dd>我会先确认反馈对应的需求和使用场景，再调整版式、图形或原型。做线下物料时，也会和制作方一起核对文件和安装要求。</dd>
+            </div>
+            <div class="faq-exchange">
+              <dt>一个项目通常需要多久？</dt>
+              <dd>时间取决于交付范围、研究深度和修改轮次。沟通时可以先确认交付物和时间节点，再安排初稿、反馈与交付。</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
     </main>
 
     <footer class="portfolio-footer" aria-label="联系方式与网站链接">
       <div class="footer-column">
         <h2>页面</h2>
-        <a href="../works/">作品总览</a>
-        <a href="../resume/">个人履历</a>
+        <a href="works/">作品总览</a>
+        <a href="resume/">个人履历</a>
       </div>
       <div class="footer-column">
         <h2>联系</h2>
@@ -105,12 +204,12 @@
         <button type="button" data-contact-trigger aria-haspopup="dialog" lang="en">Text me</button>
       </div>
       <a class="footer-top" href="#top">回到顶部 ↑</a>
-      <a class="footer-wordmark" href="../"><span lang="en">Zora</span> 郑雨</a>
+      <a class="footer-wordmark" href="#top"><span lang="en">Zora</span> 郑雨</a>
       <span class="footer-copyright">© 郑雨</span>
     </footer>
   </div>
 
-  <a class="page-edge page-edge-prev" href="../" aria-label="上一页：首页"><span aria-hidden="true">‹</span></a>
+  <a class="page-edge page-edge-next" href="works/" aria-label="下一页：作品总览"><span aria-hidden="true">›</span></a>
 
   <dialog class="profile-dialog contact-dialog wechat-dialog" id="wechat-dialog" aria-labelledby="wechat-title">
     <form method="dialog" class="contact-close">
@@ -125,7 +224,7 @@
       <button type="submit" class="close-button" aria-label="关闭联系卡片" autofocus>×</button>
     </form>
     <div class="contact-avatar">
-      <img src="../assets/zora-contact.webp" alt="郑雨的头像" width="825" height="1100" class="contact-avatar-photo">
+      <img src="assets/zora-contact.webp" alt="郑雨的头像" width="825" height="1100" class="contact-avatar-photo">
     </div>
     <h2 id="contact-title"><span lang="en">Zora</span> 郑雨</h2>
     <p class="contact-role">设计师 · 数字产品研究</p>
@@ -135,6 +234,42 @@
       <span class="visually-hidden" id="contact-copy-status" role="status"></span>
     </div>
     <a class="contact-send" href="https://mail.163.com/" target="_blank" rel="noopener noreferrer">打开网易邮箱 <span aria-hidden="true">↗</span></a>
+  </dialog>
+
+  <dialog class="profile-dialog" id="education-dialog" aria-labelledby="timeline-title">
+    <article>
+      <header class="panel-bar">
+        <span id="timeline-category" lang="en"></span>
+        <form method="dialog">
+          <button type="submit" class="close-button" aria-label="关闭经历" autofocus>×</button>
+        </form>
+      </header>
+      <div class="panel-copy">
+        <h2 id="timeline-title" tabindex="-1"></h2>
+        <ol class="timeline" id="timeline" role="list"></ol>
+      </div>
+      <nav class="panel-nav" aria-label="切换经历">
+        <button type="button" id="previous-section"></button>
+        <button type="button" id="next-section"></button>
+      </nav>
+    </article>
+  </dialog>
+
+  <dialog class="profile-dialog case-dialog" aria-labelledby="case-title">
+    <article>
+      <header class="panel-bar">
+        <span id="case-date"></span>
+        <form method="dialog">
+          <button type="submit" class="close-button" aria-label="关闭项目" autofocus>×</button>
+        </form>
+      </header>
+      <div class="panel-copy">
+        <h2 id="case-title"></h2>
+        <p id="case-role" class="case-role"></p>
+        <a class="case-full-link section-page-link" href="works/">打开完整项目页 ↗</a>
+        <div id="case-copy" class="case-copy"></div>
+      </div>
+    </article>
   </dialog>
 </body>
 </html>
